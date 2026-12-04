@@ -1,0 +1,61 @@
+# Never upload credentials or credentials-adjacent files
+backend/.env
+backend/node_modules/
+**/build/
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/android/local.properties
+**/android/key.properties
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.jks
+**/*.keystore
+**/key.properties
+**/local.properties
+**/google-services.json
+**/service-account*.json
+
+# Dependencies and generated files
+**/node_modules/
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/coverage/
+
+# Database backups and exports
+**/*backup*.sql
+**/*dump*.sql
+**/*.sql.gz
+**/backups/
+**/CERITA_All_*_Room_Records.txt
+
+# Temporary files and logs
+**/*.log
+**/*.tmp
+**/.DS_Store
+**/Thumbs.db
+
+# Old source code backups
+**/*.bak
+**/*.bak.*
+**/*.bak_*
+**/*.backup_*
+**/*.before_*
+**/*_backup.js
+**/*.old
+**/*.orig
+
+# Private database files
+**/*.sql
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.dump
+
